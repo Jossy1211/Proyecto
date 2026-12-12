@@ -1,0 +1,76 @@
+{
+  "servicios": [
+    {
+      "id": 1,
+      "categoria": "telecomunicaciones",
+      "titulo": "Diseño e Implementación de Redes y Fibra Óptica",
+      "descripcion": "Cableado estructurado, instalación de gabinetes, ODF, cierres de fibra óptica, redes WiFi empresariales y redes de acceso.",
+      "imagen": "assets/img/portafolio/telecomunicaciones.jpeg"
+    },
+    {
+      "id": 2,
+      "categoria": "seguridad",
+      "titulo": "Sistemas de Videovigilancia (CCTV)",
+      "descripcion": "Instalación y configuración de cámaras de seguridad IP y analógicas en postes, exteriores e interiores con gabinetes de protección.",
+      "imagen": "assets/img/portafolio/seguridad.jpeg"
+    },
+    {
+      "id": 3,
+      "categoria": "electricidad",
+      "titulo": "Redes Eléctricas de Alta y Baja Tensión",
+      "descripcion": "Instalaciones eléctricas residenciales, comerciales e industriales, canalizaciones eléctricas y mantenimiento preventivo.",
+      "imagen": "assets/img/portafolio/electricidad.jpeg"
+    },
+    {
+      "id": 4,
+      "categoria": "construccion",
+      "titulo": "Construcción de Obra Gris y Nodos",
+      "descripcion": "Construcción de pedestales con bolardos de protección, nodos de telecomunicaciones, oficinas y canalizaciones subterráneas.",
+      "imagen": "assets/img/portafolio/construccion.jpeg"
+    }
+  ],
+  "galeria": [
+    {
+      "titulo": "Cableado Estructurado e Instalación de Gabinetes",
+      "categoria": "Telecomunicaciones",
+      "detalle": "Montaje de racks de pared, organización de patch cords y equipos activos.",
+      "imagen": "assets/img/portafolio/01.png"
+    },
+    {
+      "titulo": "Instalación de ODF y Cierres de Fibra Óptica",
+      "categoria": "Fibra Óptica",
+      "detalle": "Fusión de hilos de fibra óptica, bandejas de empalme y certificación con OTDR.",
+      "imagen": "assets/img/portafolio/02.png"
+    },
+    {
+      "titulo": "Construcción de Red de Acceso Aérea",
+      "categoria": "Planta Externa",
+      "detalle": "Tendido de cable de fibra óptica en posteadura de media y baja tensión en Guanacaste.",
+      "imagen": "assets/img/portafolio/03.png"
+    },
+    {
+      "titulo": "Instalación de Cámaras de Videovigilancia",
+      "categoria": "Seguridad",
+      "detalle": "Cámaras PTZ y tipo bala montadas en postes con gabinetes NEMA.",
+      "imagen": "assets/img/portafolio/04.png"
+    },
+    {
+      "titulo": "Instalación de internet, telefonía y cable residenciales",
+      "categoria": "Internet",
+      "detalle": "Acometidas residenciales, instalación y configuración de routers/ONT, puntos de red, líneas telefónicas y señal de cable con pruebas de velocidad y calidad.",
+      "imagen": "assets/img/portafolio/05.png"
+    },
+    {
+      "titulo": "Construcción de Pedestales y Obra Gris",
+      "categoria": "Obra Civil",
+      "detalle": "Bases de concreto armado, cajas de registro y bolardos amarillos de seguridad.",
+      "imagen": "assets/img/portafolio/06.png"
+    },
+    {
+      "titulo": "Construcción de Nodos y Oficinas Técnicas",
+      "categoria": "Infraestructura",
+      "detalle": "Edificación completa de casetas de nodos con climatización y acometida eléctrica.",
+      "imagen": "assets/img/portafolio/07.png"
+    }
+  ]
+}

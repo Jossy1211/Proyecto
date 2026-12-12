@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ubicación y Ruta | Construction RNC Technology S.A.</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+
+  <header class="site-header py-3">
+    <div class="container d-flex align-items-center justify-content-between">
+      <h1 class="h4 mb-0 brand-title">Construction <span class="brand-highlight">RNC Technology</span> S.A.</h1>
+      <span class="badge bg-warning text-dark">Geolocalización</span>
+    </div>
+  </header>
+
+  <nav class="navbar navbar-expand-lg navbar-dark navbar-rnc sticky-top">
+    <div class="container">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menuPrincipal">
+        <ul class="navbar-nav mx-auto gap-1">
+          <li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="../historia.html">Nosotros e Historia</a></li>
+          <li class="nav-item"><a class="nav-link" href="../Proveedores/servicios.html">Servicios</a></li>
+          <li class="nav-item"><a class="nav-link" href="../assets/img/galeria.html">Galería Multimedia</a></li>
+          <li class="nav-item"><a class="nav-link active" href="ubicacion.html">Ubicación y Ruta</a></li>
+          <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+          <li class="nav-item"><a class="nav-link" href="acerca.html">Acerca del Sitio</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container my-5">
+    <h2 class="section-title">Ubicación y Trazado de Ruta</h2>
+    <div class="row g-4">
+      <div class="col-lg-5">
+        <div class="card card-rnc p-4 h-100">
+          <h4 class="fw-bold text-success"><i class="bi bi-pin-map-fill me-2"></i>Nuestra Sede Central</h4>
+          <p class="mt-2"><strong>Dirección:</strong> Guanacaste, Nicoya, de la escuela de Gamalotal 3 kilómetros al oeste.</p>
+          <p><strong>Coordenadas de referencia:</strong> 10.061198° N, 85.505402° W</p>
+          <hr>
+          <h5 class="fw-bold">Calcular Ruta desde mi Ubicación</h5>
+          <p class="small text-muted">Presiona el botón para obtener tus coordenadas actuales mediante la API de Geolocalización y trazar la ruta más cercana hacia nuestras oficinas.</p>
+          <button id="btn-geolocalizar" type="button" class="btn btn-primary w-100 mb-3">
+            <i class="bi bi-crosshair me-2"></i>Detectar mi Ubicación y Trazar Ruta
+          </button>
+          <div id="estado-geo" class="alert alert-secondary small mb-0">
+            Esperando solicitud de ubicación...
+          </div>
+          <a id="link-ruta-externa" href="https://www.google.com/maps/dir/?api=1&destination=10.1438,-85.4530" target="_blank" rel="noopener noreferrer" class="btn btn-outline-success w-100 mt-3">
+            <i class="bi bi-sign-turn-right-fill me-1"></i>Abrir Ruta en Google Maps
+          </a>
+        </div>
+      </div>
+
+      <div class="col-lg-7">
+        <div class="card card-rnc p-2 h-100">
+          <div id="mapa-google" style="width: 100%; min-height: 400px; height: 100%; border-radius: 8px;"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="page-nav-links d-flex justify-content-between align-items-center mt-5">
+      <a href="../assets/img/galeria.html" class="btn btn-outline-secondary"><i class="bi bi-arrow-left-circle me-1"></i> Anterior: Galería</a>
+      <a href="contacto.html" class="btn btn-success">Siguiente: Contacto <i class="bi bi-arrow-right-circle ms-1"></i></a>
+    </div>
+  </main>
+
+  <footer class="site-footer py-4 mt-auto">
+    <div class="container text-center small">
+      <p class="mb-0">&copy; 2026 Construction RNC Technology S.A.</p>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../js/scripts.js"></script>
+  <script async defer src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBuTF0xi4bz5YUFZ5ZrAb1sfEt43SfpNGo&callback=initMapaRNC"></script>
+</body>
+</html>

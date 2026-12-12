@@ -1,0 +1,144 @@
+:root {
+  --rnc-green: #1b6b38;
+  --rnc-green-light: #7cb342;
+  --rnc-blue: #0d47a1;
+  --rnc-dark: #16202a;
+  --rnc-bg: #f4f7f6;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--rnc-bg);
+  color: #2c3e50;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+}
+
+/* Header con imagen de fondo y gradiente corporativo */
+.site-header {
+  background: linear-gradient(135deg, rgba(22, 32, 42, 0.92), rgba(27, 107, 56, 0.88)),
+              url('https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat;
+  color: #ffffff;
+  border-bottom: 4px solid var(--rnc-green-light);
+}
+
+.brand-title {
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  color: #ffffff;
+  text-shadow: 1px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.brand-highlight {
+  color: #aeea00;
+}
+
+/* Navegación interactiva */
+.navbar-rnc {
+  background-color: var(--rnc-dark);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+}
+
+.navbar-rnc .nav-link {
+  color: #e2e8f0;
+  font-weight: 500;
+  padding: 0.75rem 1rem;
+  border-radius: 6px;
+  transition: all 0.25s ease;
+}
+
+.navbar-rnc .nav-link:hover,
+.navbar-rnc .nav-link.active {
+  background-color: var(--rnc-green);
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+/* Carrusel responsivo */
+.carousel-item img {
+  height: 430px;
+  object-fit: cover;
+  filter: brightness(0.65);
+}
+
+.carousel-caption {
+  background: rgba(22, 32, 42, 0.75);
+  border-left: 5px solid var(--rnc-green-light);
+  border-radius: 8px;
+  padding: 1.25rem;
+}
+
+/* Tarjetas y paneles */
+.card-rnc {
+  border: none;
+  border-top: 4px solid var(--rnc-green);
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card-rnc:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12);
+}
+
+.section-title {
+  color: var(--rnc-green);
+  font-weight: 700;
+  border-bottom: 3px solid var(--rnc-green-light);
+  display: inline-block;
+  padding-bottom: 0.35rem;
+  margin-bottom: 1.5rem;
+}
+
+/* Barra de Redes Sociales y WhatsApp */
+.social-bar {
+  background: linear-gradient(90deg, var(--rnc-blue), var(--rnc-green));
+  color: #fff;
+  border-radius: 12px;
+}
+
+.btn-whatsapp {
+  background-color: #25d366;
+  color: #ffffff;
+  font-weight: 700;
+  border: none;
+  transition: transform 0.2s ease;
+}
+
+.btn-whatsapp:hover {
+  background-color: #1ebe5d;
+  color: #ffffff;
+  transform: scale(1.05);
+}
+
+/* Footer con imagen de fondo */
+.site-footer {
+  background: linear-gradient(rgba(15, 23, 30, 0.94), rgba(15, 23, 30, 0.96)),
+              url('https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat;
+  color: #cbd5e1;
+  border-top: 4px solid var(--rnc-green);
+}
+
+.site-footer a {
+  color: #94a3b8;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.site-footer a:hover {
+  color: #aeea00;
+}
+
+/* Navegación ida y vuelta entre páginas */
+.page-nav-links {
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 1rem 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
